@@ -15,11 +15,11 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 🚀 Released [v1.2.1](https://github.com/itokun99/prabu/releases/tag/v1.2.1) in [itokun99/prabu](https://github.com/itokun99/prabu) · _2 hours ago_
-- 🐛 Closed issue [#7](https://github.com/itokun99/prabu/issues/7) "Harden OMO session retention and trusted per-chat identity" in [itokun99/prabu](https://github.com/itokun99/prabu) · _2 hours ago_
-- 🔀 Merged PR [#6](https://github.com/itokun99/prabu/pull/6) "fix: restore OMO session continuity and guardrails" in [itokun99/prabu](https://github.com/itokun99/prabu) · _2 hours ago_
-- 🐛 Opened issue [#7](https://github.com/itokun99/prabu/issues/7) "Harden OMO session retention and trusted per-chat identity" in [itokun99/prabu](https://github.com/itokun99/prabu) · _3 hours ago_
-- 🔀 Opened PR [#6](https://github.com/itokun99/prabu/pull/6) "fix: restore OMO session continuity and guardrails" in [itokun99/prabu](https://github.com/itokun99/prabu) · _3 hours ago_
+- 🚀 Released [v1.2.1](https://github.com/itokun99/prabu/releases/tag/v1.2.1) in [itokun99/prabu](https://github.com/itokun99/prabu) · _10 hours ago_
+- 🐛 Closed issue [#7](https://github.com/itokun99/prabu/issues/7) "Harden OMO session retention and trusted per-chat identity" in [itokun99/prabu](https://github.com/itokun99/prabu) · _11 hours ago_
+- 🔀 Merged PR [#6](https://github.com/itokun99/prabu/pull/6) "fix: restore OMO session continuity and guardrails" in [itokun99/prabu](https://github.com/itokun99/prabu) · _11 hours ago_
+- 🐛 Opened issue [#7](https://github.com/itokun99/prabu/issues/7) "Harden OMO session retention and trusted per-chat identity" in [itokun99/prabu](https://github.com/itokun99/prabu) · _11 hours ago_
+- 🔀 Opened PR [#6](https://github.com/itokun99/prabu/pull/6) "fix: restore OMO session continuity and guardrails" in [itokun99/prabu](https://github.com/itokun99/prabu) · _11 hours ago_
 - 📝 Pushed 2 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`main`) — "feat: preserve OMO session continuity in delegation" · _1 day ago_
 - 🚀 Released [v1.2.0](https://github.com/itokun99/prabu/releases/tag/v1.2.0) in [itokun99/prabu](https://github.com/itokun99/prabu) · _1 day ago_
 - 🐛 Opened issue [#5](https://github.com/itokun99/prabu/issues/5) "Add bounded retention for Telegram OMO sessions" in [itokun99/prabu](https://github.com/itokun99/prabu) · _1 day ago_
