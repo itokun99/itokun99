@@ -15,6 +15,7 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
+- 📝 Pushed 3 commits to [itokun99/homebrew-prabu](https://github.com/itokun99/homebrew-prabu) (`main`) — "bump prabu to 1.2.0 with persistent sessions" · _2 days ago_
 - 📝 Pushed 4 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`main`) — "build: embed version via main.version ldflags" · _2 days ago_
 - 📝 Pushed 1 commit to [itokun99/homebrew-prabu](https://github.com/itokun99/homebrew-prabu) (`main`) — "Rename omotg to prabu, install prebuilt multi-platform binaries" · _2 days ago_
 - 🚀 Released [v1.2.1](https://github.com/itokun99/prabu/releases/tag/v1.2.1) in [itokun99/prabu](https://github.com/itokun99/prabu) · _1 day ago_
@@ -24,7 +25,6 @@ _Last 10 public events — refreshed automatically._
 - 🔀 Opened PR [#6](https://github.com/itokun99/prabu/pull/6) "fix: restore OMO session continuity and guardrails" in [itokun99/prabu](https://github.com/itokun99/prabu) · _1 day ago_
 - 📝 Pushed 2 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`main`) — "feat: preserve OMO session continuity in delegation" · _2 days ago_
 - 🚀 Released [v1.2.0](https://github.com/itokun99/prabu/releases/tag/v1.2.0) in [itokun99/prabu](https://github.com/itokun99/prabu) · _2 days ago_
-- 🐛 Opened issue [#5](https://github.com/itokun99/prabu/issues/5) "Add bounded retention for Telegram OMO sessions" in [itokun99/prabu](https://github.com/itokun99/prabu) · _2 days ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
