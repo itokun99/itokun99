@@ -15,16 +15,16 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 📝 Pushed 1 commit to [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) (`main`) — "feat: white-label port to cmd-slim" · _17 hours ago_
-- 📝 Pushed 2 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`main`) — "fix: omo session guardrails for zero_claw delegation" · _3 days ago_
-- 📝 Pushed 3 commits to [itokun99/homebrew-prabu](https://github.com/itokun99/homebrew-prabu) (`main`) — "bump prabu to 1.2.0 with persistent sessions" · _4 days ago_
-- 📝 Pushed 4 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`main`) — "build: embed version via main.version ldflags" · _4 days ago_
-- 📝 Pushed 1 commit to [itokun99/homebrew-prabu](https://github.com/itokun99/homebrew-prabu) (`main`) — "Rename omotg to prabu, install prebuilt multi-platform binaries" · _4 days ago_
-- 🚀 Released [v1.2.1](https://github.com/itokun99/prabu/releases/tag/v1.2.1) in [itokun99/prabu](https://github.com/itokun99/prabu) · _3 days ago_
-- 🐛 Closed issue [#7](https://github.com/itokun99/prabu/issues/7) "Harden OMO session retention and trusted per-chat identity" in [itokun99/prabu](https://github.com/itokun99/prabu) · _3 days ago_
-- 🔀 Merged PR [#6](https://github.com/itokun99/prabu/pull/6) "fix: restore OMO session continuity and guardrails" in [itokun99/prabu](https://github.com/itokun99/prabu) · _3 days ago_
-- 🐛 Opened issue [#7](https://github.com/itokun99/prabu/issues/7) "Harden OMO session retention and trusted per-chat identity" in [itokun99/prabu](https://github.com/itokun99/prabu) · _3 days ago_
-- 🔀 Opened PR [#6](https://github.com/itokun99/prabu/pull/6) "fix: restore OMO session continuity and guardrails" in [itokun99/prabu](https://github.com/itokun99/prabu) · _3 days ago_
+- 📝 Pushed 9 commits to [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) (`main`) — "refactor!: rewrite cmd-slim as a Command Code mod" · _1 day ago_
+- 📝 Pushed 2 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`main`) — "fix: omo session guardrails for zero_claw delegation" · _4 days ago_
+- 📝 Pushed 3 commits to [itokun99/homebrew-prabu](https://github.com/itokun99/homebrew-prabu) (`main`) — "bump prabu to 1.2.0 with persistent sessions" · _5 days ago_
+- 📝 Pushed 4 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`main`) — "build: embed version via main.version ldflags" · _5 days ago_
+- 📝 Pushed 1 commit to [itokun99/homebrew-prabu](https://github.com/itokun99/homebrew-prabu) (`main`) — "Rename omotg to prabu, install prebuilt multi-platform binaries" · _5 days ago_
+- 🚀 Released [v1.2.1](https://github.com/itokun99/prabu/releases/tag/v1.2.1) in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
+- 🐛 Closed issue [#7](https://github.com/itokun99/prabu/issues/7) "Harden OMO session retention and trusted per-chat identity" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
+- 🔀 Merged PR [#6](https://github.com/itokun99/prabu/pull/6) "fix: restore OMO session continuity and guardrails" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
+- 🐛 Opened issue [#7](https://github.com/itokun99/prabu/issues/7) "Harden OMO session retention and trusted per-chat identity" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
+- 🔀 Opened PR [#6](https://github.com/itokun99/prabu/pull/6) "fix: restore OMO session continuity and guardrails" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
