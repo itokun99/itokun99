@@ -15,16 +15,16 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 📝 Pushed 9 commits to [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) (`main`) — "refactor!: rewrite cmd-slim as a Command Code mod" · _1 day ago_
-- 📝 Pushed 2 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`main`) — "fix: omo session guardrails for zero_claw delegation" · _4 days ago_
-- 📝 Pushed 3 commits to [itokun99/homebrew-prabu](https://github.com/itokun99/homebrew-prabu) (`main`) — "bump prabu to 1.2.0 with persistent sessions" · _5 days ago_
-- 📝 Pushed 4 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`main`) — "build: embed version via main.version ldflags" · _5 days ago_
-- 📝 Pushed 1 commit to [itokun99/homebrew-prabu](https://github.com/itokun99/homebrew-prabu) (`main`) — "Rename omotg to prabu, install prebuilt multi-platform binaries" · _5 days ago_
-- 🚀 Released [v1.2.1](https://github.com/itokun99/prabu/releases/tag/v1.2.1) in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
-- 🐛 Closed issue [#7](https://github.com/itokun99/prabu/issues/7) "Harden OMO session retention and trusted per-chat identity" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
-- 🔀 Merged PR [#6](https://github.com/itokun99/prabu/pull/6) "fix: restore OMO session continuity and guardrails" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
-- 🐛 Opened issue [#7](https://github.com/itokun99/prabu/issues/7) "Harden OMO session retention and trusted per-chat identity" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
-- 🔀 Opened PR [#6](https://github.com/itokun99/prabu/pull/6) "fix: restore OMO session continuity and guardrails" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
+- 🔀 Merged PR [#3](https://github.com/itokun99/cmd-slim/pull/3) "ci: create a GitHub release for published versions" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _6 hours ago_
+- 🚀 Released [v4.1.1](https://github.com/itokun99/cmd-slim/releases/tag/v4.1.1) in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _6 hours ago_
+- 🔀 Opened PR [#3](https://github.com/itokun99/cmd-slim/pull/3) "ci: create a GitHub release for published versions" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _6 hours ago_
+- 🔀 Merged PR [#2](https://github.com/itokun99/cmd-slim/pull/2) "chore: release 4.1.1" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _6 hours ago_
+- 🔀 Opened PR [#2](https://github.com/itokun99/cmd-slim/pull/2) "chore: release 4.1.1" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _6 hours ago_
+- 🔀 Merged PR [#1](https://github.com/itokun99/cmd-slim/pull/1) "fix: load the bundled skills from the packed mod" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _6 hours ago_
+- 🔀 Opened PR [#1](https://github.com/itokun99/cmd-slim/pull/1) "fix: load the bundled skills from the packed mod" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _6 hours ago_
+- 📝 Pushed 11 commits to [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) (`main`) — "ci: add verify and auto-release workflows" · _15 hours ago_
+- 📝 Pushed 2 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`main`) — "fix: omo session guardrails for zero_claw delegation" · _5 days ago_
+- 📝 Pushed 3 commits to [itokun99/homebrew-prabu](https://github.com/itokun99/homebrew-prabu) (`main`) — "bump prabu to 1.2.0 with persistent sessions" · _6 days ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
@@ -32,8 +32,8 @@ _Last 10 public events — refreshed automatically._
 _Most active public repositories in the last 7 days — refreshed automatically._
 
 <!--START_SECTION:weekly-->
-1. [**prabu**](https://github.com/itokun99/prabu) — 📝 8 commits · 🔀 3 PRs · 🐛 4 issues · 🚀 4 releases
-2. [**cmd-slim**](https://github.com/itokun99/cmd-slim) — 📝 8 commits
+1. [**cmd-slim**](https://github.com/itokun99/cmd-slim) — 📝 24 commits · 🔀 3 PRs · 🚀 1 release
+2. [**prabu**](https://github.com/itokun99/prabu) — 📝 8 commits · 🔀 3 PRs · 🐛 4 issues · 🚀 4 releases
 <!--END_SECTION:weekly-->
 
 ## Projects
@@ -45,8 +45,8 @@ _Refreshed automatically — open-source repositories active in the last year (p
 
 | Repository | Description |
 | --- | --- |
+| [**cmd-slim**](https://github.com/itokun99/cmd-slim) | Lean, fine tuned Command Code multi agent suite · Mix any models · Auto delegate tasks |
 | [**codepelajar-react**](https://github.com/itokun99/codepelajar-react) ⭐ 10 | A Blogger Template with React JS (Open Source). · [codepelajar.blogspot.com](https://codepelajar.blogspot.com/) |
-| [**cmd-slim**](https://github.com/itokun99/cmd-slim) | Lean, fine tuned Command Code multi agent suite · Mix any models · Auto delegate tasks · [ohmyopencodeslim.com](https://ohmyopencodeslim.com/) |
 | [**miwarang**](https://github.com/itokun99/miwarang) ⭐ 4 | Unified prompt-driven delegation tool: hand tasks to OpenCode CLI, Command Code, Koma, or any CLI a… |
 | [**gowebp**](https://github.com/itokun99/gowebp) | Go library + CLI to convert images to/from WebP (wraps libwebp). brew install itokun99/gowebp/gowebp |
 | [**lazyomo**](https://github.com/itokun99/lazyomo) ⭐ 2 | Supported multiple config for Opencode + Oh My Openagent |
