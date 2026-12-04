@@ -15,16 +15,16 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 🔀 Merged PR [#3](https://github.com/itokun99/cmd-slim/pull/3) "ci: create a GitHub release for published versions" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _6 hours ago_
-- 🚀 Released [v4.1.1](https://github.com/itokun99/cmd-slim/releases/tag/v4.1.1) in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _6 hours ago_
-- 🔀 Opened PR [#3](https://github.com/itokun99/cmd-slim/pull/3) "ci: create a GitHub release for published versions" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _6 hours ago_
-- 🔀 Merged PR [#2](https://github.com/itokun99/cmd-slim/pull/2) "chore: release 4.1.1" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _6 hours ago_
-- 🔀 Opened PR [#2](https://github.com/itokun99/cmd-slim/pull/2) "chore: release 4.1.1" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _6 hours ago_
-- 🔀 Merged PR [#1](https://github.com/itokun99/cmd-slim/pull/1) "fix: load the bundled skills from the packed mod" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _6 hours ago_
-- 🔀 Opened PR [#1](https://github.com/itokun99/cmd-slim/pull/1) "fix: load the bundled skills from the packed mod" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _6 hours ago_
-- 📝 Pushed 11 commits to [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) (`main`) — "ci: add verify and auto-release workflows" · _15 hours ago_
+- 📝 Pushed 6 commits to [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) (`main`) — "ci: log OIDC claims to diagnose trusted publishing" · _23 hours ago_
+- 🔀 Merged PR [#3](https://github.com/itokun99/cmd-slim/pull/3) "ci: create a GitHub release for published versions" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _14 hours ago_
+- 🚀 Released [v4.1.1](https://github.com/itokun99/cmd-slim/releases/tag/v4.1.1) in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _14 hours ago_
+- 🔀 Opened PR [#3](https://github.com/itokun99/cmd-slim/pull/3) "ci: create a GitHub release for published versions" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _14 hours ago_
+- 🔀 Merged PR [#2](https://github.com/itokun99/cmd-slim/pull/2) "chore: release 4.1.1" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _15 hours ago_
+- 🔀 Opened PR [#2](https://github.com/itokun99/cmd-slim/pull/2) "chore: release 4.1.1" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _15 hours ago_
+- 🔀 Merged PR [#1](https://github.com/itokun99/cmd-slim/pull/1) "fix: load the bundled skills from the packed mod" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _15 hours ago_
+- 🔀 Opened PR [#1](https://github.com/itokun99/cmd-slim/pull/1) "fix: load the bundled skills from the packed mod" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _15 hours ago_
+- 📝 Pushed 11 commits to [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) (`main`) — "ci: add verify and auto-release workflows" · _1 day ago_
 - 📝 Pushed 2 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`main`) — "fix: omo session guardrails for zero_claw delegation" · _5 days ago_
-- 📝 Pushed 3 commits to [itokun99/homebrew-prabu](https://github.com/itokun99/homebrew-prabu) (`main`) — "bump prabu to 1.2.0 with persistent sessions" · _6 days ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
@@ -33,7 +33,7 @@ _Most active public repositories in the last 7 days — refreshed automatically.
 
 <!--START_SECTION:weekly-->
 1. [**cmd-slim**](https://github.com/itokun99/cmd-slim) — 📝 24 commits · 🔀 3 PRs · 🚀 1 release
-2. [**prabu**](https://github.com/itokun99/prabu) — 📝 8 commits · 🔀 3 PRs · 🐛 4 issues · 🚀 4 releases
+2. [**prabu**](https://github.com/itokun99/prabu) — 📝 7 commits · 🔀 3 PRs · 🐛 4 issues · 🚀 3 releases
 <!--END_SECTION:weekly-->
 
 ## Projects
