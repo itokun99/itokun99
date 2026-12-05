@@ -15,16 +15,16 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
+- 📝 Pushed 2 commits to [itokun99/miwarang](https://github.com/itokun99/miwarang) (`main`) — "docs: refresh init-deep guidance for unified delegation architecture" · _7 hours ago_
+- 💬 Commented on [#8](https://github.com/itokun99/prabu/issues/8) "Prabu v2: assistant profile + omo headless RPC bridge with …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _5 hours ago_
+- 💬 Commented on [#10](https://github.com/itokun99/prabu/issues/10) "Investigate: bot does not respond to mention in Telegram gr…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
+- 🐛 Closed issue [#10](https://github.com/itokun99/prabu/issues/10) "Investigate: bot does not respond to mention in Telegram gr…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
+- 💬 Commented on [#10](https://github.com/itokun99/prabu/issues/10) "Investigate: bot does not respond to mention in Telegram gr…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
+- 💬 Commented on [#10](https://github.com/itokun99/prabu/issues/10) "Investigate: bot does not respond to mention in Telegram gr…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
+- 💬 Commented on [#10](https://github.com/itokun99/prabu/issues/10) "Investigate: bot does not respond to mention in Telegram gr…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
+- 🔀 Merged PR [#6](https://github.com/itokun99/miwarang/pull/6) "docs: refresh init-deep guidance" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _7 hours ago_
+- 🔀 Opened PR [#6](https://github.com/itokun99/miwarang/pull/6) "docs: refresh init-deep guidance" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _7 hours ago_
 - 📝 Pushed 2 commits to [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) (`main`) — "ci: create a GitHub release for published versions" · _1 day ago_
-- 🐛 Opened issue [#9](https://github.com/itokun99/prabu/issues/9) "Design exploration (parked): multi-agent and subagent suppo…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _50 minutes ago_
-- 🐛 Opened issue [#10](https://github.com/itokun99/prabu/issues/10) "Investigate: bot does not respond to mention in Telegram gr…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _50 minutes ago_
-- 🐛 Opened issue [#8](https://github.com/itokun99/prabu/issues/8) "Prabu v2: assistant profile + omo headless RPC bridge with …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _1 hour ago_
-- 📝 Pushed 6 commits to [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) (`main`) — "ci: log OIDC claims to diagnose trusted publishing" · _1 day ago_
-- 🔀 Merged PR [#3](https://github.com/itokun99/cmd-slim/pull/3) "ci: create a GitHub release for published versions" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _1 day ago_
-- 🚀 Released [v4.1.1](https://github.com/itokun99/cmd-slim/releases/tag/v4.1.1) in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _1 day ago_
-- 🔀 Opened PR [#3](https://github.com/itokun99/cmd-slim/pull/3) "ci: create a GitHub release for published versions" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _1 day ago_
-- 🔀 Merged PR [#2](https://github.com/itokun99/cmd-slim/pull/2) "chore: release 4.1.1" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _1 day ago_
-- 🔀 Opened PR [#2](https://github.com/itokun99/cmd-slim/pull/2) "chore: release 4.1.1" in [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) · _1 day ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
@@ -34,6 +34,7 @@ _Most active public repositories in the last 7 days — refreshed automatically.
 <!--START_SECTION:weekly-->
 1. [**cmd-slim**](https://github.com/itokun99/cmd-slim) — 📝 24 commits · 🔀 3 PRs · 🚀 1 release
 2. [**prabu**](https://github.com/itokun99/prabu) — 📝 2 commits · 🔀 1 PR · 🐛 4 issues · 🚀 1 release
+3. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 2 commits · 🔀 1 PR
 <!--END_SECTION:weekly-->
 
 ## Projects
@@ -45,9 +46,9 @@ _Refreshed automatically — open-source repositories active in the last year (p
 
 | Repository | Description |
 | --- | --- |
+| [**miwarang**](https://github.com/itokun99/miwarang) ⭐ 4 | Unified prompt-driven delegation tool: hand tasks to OpenCode CLI, Command Code, Koma, or any CLI a… |
 | [**cmd-slim**](https://github.com/itokun99/cmd-slim) | Lean, fine tuned Command Code multi agent suite · Mix any models · Auto delegate tasks |
 | [**codepelajar-react**](https://github.com/itokun99/codepelajar-react) ⭐ 10 | A Blogger Template with React JS (Open Source). · [codepelajar.blogspot.com](https://codepelajar.blogspot.com/) |
-| [**miwarang**](https://github.com/itokun99/miwarang) ⭐ 4 | Unified prompt-driven delegation tool: hand tasks to OpenCode CLI, Command Code, Koma, or any CLI a… |
 | [**gowebp**](https://github.com/itokun99/gowebp) | Go library + CLI to convert images to/from WebP (wraps libwebp). brew install itokun99/gowebp/gowebp |
 | [**lazyomo**](https://github.com/itokun99/lazyomo) ⭐ 2 | Supported multiple config for Opencode + Oh My Openagent |
 | [**kiwari**](https://github.com/itokun99/kiwari) | Render your latest public GitHub activity into a README - commits, PRs, issues, releases; list or t… |
