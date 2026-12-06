@@ -15,16 +15,16 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 📝 Pushed 2 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`ci/release-workflows`) — "ci: release only on version tags" · _5 hours ago_
-- 🔀 Opened PR [#15](https://github.com/itokun99/prabu/pull/15) "ci: automate cross-platform releases" in [itokun99/prabu](https://github.com/itokun99/prabu) · _5 hours ago_
-- 📝 Pushed 2 commits to [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) (`main`) — "fix: load the bundled skills from the packed mod" · _2 days ago_
-- 🐛 Opened issue [#14](https://github.com/itokun99/prabu/issues/14) "Website: VitePress site in website/ ported from README, aut…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _13 hours ago_
-- 🐛 Opened issue [#13](https://github.com/itokun99/prabu/issues/13) "Refactor: dead v1 SOUL path removal, constants consolidatio…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _18 hours ago_
-- 🚀 Released [v1.3.0](https://github.com/itokun99/prabu/releases/tag/v1.3.0) in [itokun99/prabu](https://github.com/itokun99/prabu) · _18 hours ago_
-- 🐛 Opened issue [#12](https://github.com/itokun99/prabu/issues/12) "CI/CD: GitHub Actions workflow for automated build, test, a…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _18 hours ago_
-- 🔀 Merged PR [#11](https://github.com/itokun99/prabu/pull/11) "feat: bounded session retention + v2 OMO RPC bridge (issues…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _18 hours ago_
-- 💬 Commented on [#11](https://github.com/itokun99/prabu/pull/11) "feat: bounded session retention + v2 OMO RPC bridge (issues…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _18 hours ago_
-- 🔀 Opened PR [#11](https://github.com/itokun99/prabu/pull/11) "feat: bounded session retention + v2 OMO RPC bridge (issues…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _19 hours ago_
+- 🐛 Opened issue [#18](https://github.com/itokun99/miwarang/issues/18) "DOC: Search, sitemap, polish (OG tags, lastUpdated, dead-li…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _27 minutes ago_
+- 🐛 Opened issue [#17](https://github.com/itokun99/miwarang/issues/17) "DOC: Deploy to GitHub Pages via Actions" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _27 minutes ago_
+- 🐛 Opened issue [#16](https://github.com/itokun99/miwarang/issues/16) "DOC: Contributing page" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _27 minutes ago_
+- 🐛 Opened issue [#15](https://github.com/itokun99/miwarang/issues/15) "DOC: Skill page (agent-facing usage)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _27 minutes ago_
+- 🐛 Opened issue [#14](https://github.com/itokun99/miwarang/issues/14) "DOC: Releases section from docs/releases/*.md" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _27 minutes ago_
+- 🐛 Opened issue [#13](https://github.com/itokun99/miwarang/issues/13) "DOC: Lifecycle & troubleshooting page" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _27 minutes ago_
+- 🐛 Opened issue [#12](https://github.com/itokun99/miwarang/issues/12) "DOC: Tool API reference — delegate/wait/cancel contract" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _27 minutes ago_
+- 🐛 Opened issue [#11](https://github.com/itokun99/miwarang/issues/11) "DOC: Reference — configuration, delegation chain, backends" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _27 minutes ago_
+- 🐛 Opened issue [#10](https://github.com/itokun99/miwarang/issues/10) "DOC: Guide pages — install, quickstart, hosts (from README)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _27 minutes ago_
+- 🐛 Opened issue [#9](https://github.com/itokun99/miwarang/issues/9) "DOC: Site skeleton — home page, nav, sidebar, theme" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _28 minutes ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
@@ -32,9 +32,9 @@ _Last 10 public events — refreshed automatically._
 _Most active public repositories in the last 7 days — refreshed automatically._
 
 <!--START_SECTION:weekly-->
-1. [**cmd-slim**](https://github.com/itokun99/cmd-slim) — 📝 24 commits · 🔀 3 PRs · 🚀 1 release
-2. [**prabu**](https://github.com/itokun99/prabu) — 📝 4 commits · 🔀 2 PRs · 🐛 6 issues · 🚀 1 release
-3. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 2 commits · 🔀 1 PR
+1. [**prabu**](https://github.com/itokun99/prabu) — 📝 19 commits · 🔀 4 PRs · 🐛 9 issues · 🚀 1 release
+2. [**cmd-slim**](https://github.com/itokun99/cmd-slim) — 📝 24 commits · 🔀 3 PRs · 🚀 1 release
+3. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 2 commits · 🔀 1 PR · 🐛 12 issues
 <!--END_SECTION:weekly-->
 
 ## Projects
