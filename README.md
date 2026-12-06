@@ -15,16 +15,16 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 🐛 Opened issue [#14](https://github.com/itokun99/prabu/issues/14) "Website: VitePress site in website/ ported from README, aut…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _26 minutes ago_
-- 🐛 Opened issue [#13](https://github.com/itokun99/prabu/issues/13) "Refactor: dead v1 SOUL path removal, constants consolidatio…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _5 hours ago_
-- 🚀 Released [v1.3.0](https://github.com/itokun99/prabu/releases/tag/v1.3.0) in [itokun99/prabu](https://github.com/itokun99/prabu) · _5 hours ago_
-- 🐛 Opened issue [#12](https://github.com/itokun99/prabu/issues/12) "CI/CD: GitHub Actions workflow for automated build, test, a…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _5 hours ago_
-- 🔀 Merged PR [#11](https://github.com/itokun99/prabu/pull/11) "feat: bounded session retention + v2 OMO RPC bridge (issues…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _5 hours ago_
-- 💬 Commented on [#11](https://github.com/itokun99/prabu/pull/11) "feat: bounded session retention + v2 OMO RPC bridge (issues…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _5 hours ago_
-- 🔀 Opened PR [#11](https://github.com/itokun99/prabu/pull/11) "feat: bounded session retention + v2 OMO RPC bridge (issues…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
-- 💬 Commented on [#8](https://github.com/itokun99/prabu/issues/8) "Prabu v2: assistant profile + omo headless RPC bridge with …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
-- 🐛 Closed issue [#8](https://github.com/itokun99/prabu/issues/8) "Prabu v2: assistant profile + omo headless RPC bridge with …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
-- 💬 Commented on [#8](https://github.com/itokun99/prabu/issues/8) "Prabu v2: assistant profile + omo headless RPC bridge with …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
+- 📝 Pushed 2 commits to [itokun99/cmd-slim](https://github.com/itokun99/cmd-slim) (`main`) — "fix: load the bundled skills from the packed mod" · _2 days ago_
+- 🐛 Opened issue [#14](https://github.com/itokun99/prabu/issues/14) "Website: VitePress site in website/ ported from README, aut…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _5 hours ago_
+- 🐛 Opened issue [#13](https://github.com/itokun99/prabu/issues/13) "Refactor: dead v1 SOUL path removal, constants consolidatio…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _10 hours ago_
+- 🚀 Released [v1.3.0](https://github.com/itokun99/prabu/releases/tag/v1.3.0) in [itokun99/prabu](https://github.com/itokun99/prabu) · _10 hours ago_
+- 🐛 Opened issue [#12](https://github.com/itokun99/prabu/issues/12) "CI/CD: GitHub Actions workflow for automated build, test, a…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _10 hours ago_
+- 🔀 Merged PR [#11](https://github.com/itokun99/prabu/pull/11) "feat: bounded session retention + v2 OMO RPC bridge (issues…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _10 hours ago_
+- 💬 Commented on [#11](https://github.com/itokun99/prabu/pull/11) "feat: bounded session retention + v2 OMO RPC bridge (issues…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _10 hours ago_
+- 🔀 Opened PR [#11](https://github.com/itokun99/prabu/pull/11) "feat: bounded session retention + v2 OMO RPC bridge (issues…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _11 hours ago_
+- 💬 Commented on [#8](https://github.com/itokun99/prabu/issues/8) "Prabu v2: assistant profile + omo headless RPC bridge with …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _11 hours ago_
+- 🐛 Closed issue [#8](https://github.com/itokun99/prabu/issues/8) "Prabu v2: assistant profile + omo headless RPC bridge with …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _11 hours ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
@@ -33,7 +33,7 @@ _Most active public repositories in the last 7 days — refreshed automatically.
 
 <!--START_SECTION:weekly-->
 1. [**cmd-slim**](https://github.com/itokun99/cmd-slim) — 📝 24 commits · 🔀 3 PRs · 🚀 1 release
-2. [**prabu**](https://github.com/itokun99/prabu) — 📝 6 commits · 🔀 2 PRs · 🐛 7 issues · 🚀 2 releases
+2. [**prabu**](https://github.com/itokun99/prabu) — 📝 4 commits · 🔀 1 PR · 🐛 6 issues · 🚀 1 release
 3. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 2 commits · 🔀 1 PR
 <!--END_SECTION:weekly-->
 
