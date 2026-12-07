@@ -15,16 +15,16 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 📝 Pushed 11 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`main`) — "ci: automate cross-platform releases" · _11 hours ago_
-- 📝 Pushed 5 commits to [itokun99/miwarang](https://github.com/itokun99/miwarang) (`main`) — "feat(website): add VitePress docs site scaffold and content pages" · _4 hours ago_
-- 🐛 Closed issue [#13](https://github.com/itokun99/prabu/issues/13) "Refactor: dead v1 SOUL path removal, constants consolidatio…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 hours ago_
-- 🔀 Merged PR [#21](https://github.com/itokun99/prabu/pull/21) "Refactor: dead v1 path removal, constants consolidation, pa…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 hours ago_
-- 🐛 Closed issue [#7](https://github.com/itokun99/miwarang/issues/7) "Website: VitePress documentation site for Miwarang" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _4 hours ago_
-- 🐛 Closed issue [#18](https://github.com/itokun99/miwarang/issues/18) "DOC: Search, sitemap, polish (OG tags, lastUpdated, dead-li…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _4 hours ago_
-- 🐛 Closed issue [#17](https://github.com/itokun99/miwarang/issues/17) "DOC: Deploy to GitHub Pages via Actions" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _4 hours ago_
-- 🐛 Closed issue [#16](https://github.com/itokun99/miwarang/issues/16) "DOC: Contributing page" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _4 hours ago_
-- 🐛 Closed issue [#15](https://github.com/itokun99/miwarang/issues/15) "DOC: Skill page (agent-facing usage)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _4 hours ago_
-- 🐛 Closed issue [#14](https://github.com/itokun99/miwarang/issues/14) "DOC: Releases section from docs/releases/*.md" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _4 hours ago_
+- 🐛 Opened issue [#25](https://github.com/itokun99/prabu/issues/25) "Seed fallback_models (glm-5.3, gemini-3.8-flash) in ZeroCla…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
+- 🐛 Opened issue [#24](https://github.com/itokun99/prabu/issues/24) "Bridge enrichment: omo_tail / omo_interrupt / omo_followup …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
+- 🐛 Opened issue [#23](https://github.com/itokun99/prabu/issues/23) "SOUL guidance: banned shell probing must route to omo_task …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
+- 🐛 Opened issue [#22](https://github.com/itokun99/prabu/issues/22) "SOUL guidance: banned shell probing must route to omo_task …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
+- 💬 Commented on [#13](https://github.com/itokun99/prabu/issues/13) "Refactor: dead v1 SOUL path removal, constants consolidatio…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
+- 📝 Pushed 11 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`main`) — "ci: automate cross-platform releases" · _20 hours ago_
+- 📝 Pushed 5 commits to [itokun99/miwarang](https://github.com/itokun99/miwarang) (`main`) — "feat(website): add VitePress docs site scaffold and content pages" · _13 hours ago_
+- 🐛 Closed issue [#13](https://github.com/itokun99/prabu/issues/13) "Refactor: dead v1 SOUL path removal, constants consolidatio…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _13 hours ago_
+- 🔀 Merged PR [#21](https://github.com/itokun99/prabu/pull/21) "Refactor: dead v1 path removal, constants consolidation, pa…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _13 hours ago_
+- 🐛 Closed issue [#7](https://github.com/itokun99/miwarang/issues/7) "Website: VitePress documentation site for Miwarang" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _13 hours ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
@@ -32,7 +32,7 @@ _Last 10 public events — refreshed automatically._
 _Most active public repositories in the last 7 days — refreshed automatically._
 
 <!--START_SECTION:weekly-->
-1. [**prabu**](https://github.com/itokun99/prabu) — 📝 28 commits · 🔀 5 PRs · 🐛 9 issues · 🚀 1 release
+1. [**prabu**](https://github.com/itokun99/prabu) — 📝 28 commits · 🔀 5 PRs · 🐛 13 issues · 🚀 1 release
 2. [**cmd-slim**](https://github.com/itokun99/cmd-slim) — 📝 24 commits · 🔀 3 PRs · 🚀 1 release
 3. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 7 commits · 🔀 2 PRs · 🐛 12 issues
 <!--END_SECTION:weekly-->
