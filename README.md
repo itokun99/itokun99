@@ -15,15 +15,15 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 🔀 Merged PR [#27](https://github.com/itokun99/prabu/pull/27) "feat(release): automate SemVer release versioning" in [itokun99/prabu](https://github.com/itokun99/prabu) · _1 hour ago_
-- 🐛 Closed issue [#26](https://github.com/itokun99/prabu/issues/26) "Release automation: generate increasing SemVer versions ins…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _1 hour ago_
-- 🔀 Opened PR [#27](https://github.com/itokun99/prabu/pull/27) "feat(release): automate SemVer release versioning" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
-- 🐛 Opened issue [#26](https://github.com/itokun99/prabu/issues/26) "Release automation: generate increasing SemVer versions ins…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
-- 🐛 Opened issue [#25](https://github.com/itokun99/prabu/issues/25) "Seed fallback_models (glm-5.3, gemini-3.8-flash) in ZeroCla…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _19 hours ago_
-- 🐛 Opened issue [#24](https://github.com/itokun99/prabu/issues/24) "Bridge enrichment: omo_tail / omo_interrupt / omo_followup …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _20 hours ago_
-- 🐛 Opened issue [#23](https://github.com/itokun99/prabu/issues/23) "SOUL guidance: banned shell probing must route to omo_task …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _20 hours ago_
-- 🐛 Opened issue [#22](https://github.com/itokun99/prabu/issues/22) "SOUL guidance: banned shell probing must route to omo_task …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _20 hours ago_
-- 💬 Commented on [#13](https://github.com/itokun99/prabu/issues/13) "Refactor: dead v1 SOUL path removal, constants consolidatio…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _20 hours ago_
+- 🔀 Merged PR [#27](https://github.com/itokun99/prabu/pull/27) "feat(release): automate SemVer release versioning" in [itokun99/prabu](https://github.com/itokun99/prabu) · _10 hours ago_
+- 🐛 Closed issue [#26](https://github.com/itokun99/prabu/issues/26) "Release automation: generate increasing SemVer versions ins…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _10 hours ago_
+- 🔀 Opened PR [#27](https://github.com/itokun99/prabu/pull/27) "feat(release): automate SemVer release versioning" in [itokun99/prabu](https://github.com/itokun99/prabu) · _15 hours ago_
+- 🐛 Opened issue [#26](https://github.com/itokun99/prabu/issues/26) "Release automation: generate increasing SemVer versions ins…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _15 hours ago_
+- 🐛 Opened issue [#25](https://github.com/itokun99/prabu/issues/25) "Seed fallback_models (glm-5.3, gemini-3.8-flash) in ZeroCla…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _1 day ago_
+- 🐛 Opened issue [#24](https://github.com/itokun99/prabu/issues/24) "Bridge enrichment: omo_tail / omo_interrupt / omo_followup …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _1 day ago_
+- 🐛 Opened issue [#23](https://github.com/itokun99/prabu/issues/23) "SOUL guidance: banned shell probing must route to omo_task …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _1 day ago_
+- 🐛 Opened issue [#22](https://github.com/itokun99/prabu/issues/22) "SOUL guidance: banned shell probing must route to omo_task …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _1 day ago_
+- 💬 Commented on [#13](https://github.com/itokun99/prabu/issues/13) "Refactor: dead v1 SOUL path removal, constants consolidatio…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _1 day ago_
 - 📝 Pushed 11 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`main`) — "ci: automate cross-platform releases" · _1 day ago_
 <!--END_SECTION:activity-->
 
@@ -46,8 +46,8 @@ _Refreshed automatically — open-source repositories active in the last year (p
 
 | Repository | Description |
 | --- | --- |
-| [**miwarang**](https://github.com/itokun99/miwarang) ⭐ 4 | Unified prompt-driven delegation tool: hand tasks to OpenCode CLI, Command Code, Koma, or any CLI a… |
 | [**codepelajar-react**](https://github.com/itokun99/codepelajar-react) ⭐ 10 | A Blogger Template with React JS (Open Source). · [codepelajar.blogspot.com](https://codepelajar.blogspot.com/) |
+| [**miwarang**](https://github.com/itokun99/miwarang) ⭐ 4 | Unified prompt-driven delegation tool: hand tasks to OpenCode CLI, Command Code, Koma, or any CLI a… |
 | [**cmd-slim**](https://github.com/itokun99/cmd-slim) | Lean, fine tuned Command Code multi agent suite · Mix any models · Auto delegate tasks |
 | [**gowebp**](https://github.com/itokun99/gowebp) | Go library + CLI to convert images to/from WebP (wraps libwebp). brew install itokun99/gowebp/gowebp |
 | [**lazyomo**](https://github.com/itokun99/lazyomo) ⭐ 2 | Supported multiple config for Opencode + Oh My Openagent |
