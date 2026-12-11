@@ -18,13 +18,13 @@ _Last 10 public events — refreshed automatically._
 - 📝 Pushed 4 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`main`) — "feat(release): automate semver release versioning" · _3 days ago_
 - 🔀 Merged PR [#27](https://github.com/itokun99/prabu/pull/27) "feat(release): automate SemVer release versioning" in [itokun99/prabu](https://github.com/itokun99/prabu) · _3 days ago_
 - 🐛 Closed issue [#26](https://github.com/itokun99/prabu/issues/26) "Release automation: generate increasing SemVer versions ins…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _3 days ago_
-- 🔀 Opened PR [#27](https://github.com/itokun99/prabu/pull/27) "feat(release): automate SemVer release versioning" in [itokun99/prabu](https://github.com/itokun99/prabu) · _3 days ago_
-- 🐛 Opened issue [#26](https://github.com/itokun99/prabu/issues/26) "Release automation: generate increasing SemVer versions ins…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _3 days ago_
-- 🐛 Opened issue [#25](https://github.com/itokun99/prabu/issues/25) "Seed fallback_models (glm-5.3, gemini-3.8-flash) in ZeroCla…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _3 days ago_
-- 🐛 Opened issue [#24](https://github.com/itokun99/prabu/issues/24) "Bridge enrichment: omo_tail / omo_interrupt / omo_followup …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _3 days ago_
-- 🐛 Opened issue [#23](https://github.com/itokun99/prabu/issues/23) "SOUL guidance: banned shell probing must route to omo_task …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _3 days ago_
-- 🐛 Opened issue [#22](https://github.com/itokun99/prabu/issues/22) "SOUL guidance: banned shell probing must route to omo_task …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _3 days ago_
-- 💬 Commented on [#13](https://github.com/itokun99/prabu/issues/13) "Refactor: dead v1 SOUL path removal, constants consolidatio…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _3 days ago_
+- 🔀 Opened PR [#27](https://github.com/itokun99/prabu/pull/27) "feat(release): automate SemVer release versioning" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
+- 🐛 Opened issue [#26](https://github.com/itokun99/prabu/issues/26) "Release automation: generate increasing SemVer versions ins…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
+- 🐛 Opened issue [#25](https://github.com/itokun99/prabu/issues/25) "Seed fallback_models (glm-5.3, gemini-3.8-flash) in ZeroCla…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
+- 🐛 Opened issue [#24](https://github.com/itokun99/prabu/issues/24) "Bridge enrichment: omo_tail / omo_interrupt / omo_followup …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
+- 🐛 Opened issue [#23](https://github.com/itokun99/prabu/issues/23) "SOUL guidance: banned shell probing must route to omo_task …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
+- 🐛 Opened issue [#22](https://github.com/itokun99/prabu/issues/22) "SOUL guidance: banned shell probing must route to omo_task …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
+- 💬 Commented on [#13](https://github.com/itokun99/prabu/issues/13) "Refactor: dead v1 SOUL path removal, constants consolidatio…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
