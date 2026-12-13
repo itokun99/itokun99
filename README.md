@@ -15,16 +15,16 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 📝 Pushed 4 commits to [itokun99/prabu](https://github.com/itokun99/prabu) (`main`) — "feat(release): automate semver release versioning" · _4 days ago_
-- 🔀 Merged PR [#27](https://github.com/itokun99/prabu/pull/27) "feat(release): automate SemVer release versioning" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
-- 🐛 Closed issue [#26](https://github.com/itokun99/prabu/issues/26) "Release automation: generate increasing SemVer versions ins…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
-- 🔀 Opened PR [#27](https://github.com/itokun99/prabu/pull/27) "feat(release): automate SemVer release versioning" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
-- 🐛 Opened issue [#26](https://github.com/itokun99/prabu/issues/26) "Release automation: generate increasing SemVer versions ins…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _4 days ago_
-- 🐛 Opened issue [#25](https://github.com/itokun99/prabu/issues/25) "Seed fallback_models (glm-5.3, gemini-3.8-flash) in ZeroCla…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _5 days ago_
-- 🐛 Opened issue [#24](https://github.com/itokun99/prabu/issues/24) "Bridge enrichment: omo_tail / omo_interrupt / omo_followup …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _5 days ago_
-- 🐛 Opened issue [#23](https://github.com/itokun99/prabu/issues/23) "SOUL guidance: banned shell probing must route to omo_task …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _5 days ago_
-- 🐛 Opened issue [#22](https://github.com/itokun99/prabu/issues/22) "SOUL guidance: banned shell probing must route to omo_task …" in [itokun99/prabu](https://github.com/itokun99/prabu) · _5 days ago_
-- 💬 Commented on [#13](https://github.com/itokun99/prabu/issues/13) "Refactor: dead v1 SOUL path removal, constants consolidatio…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _5 days ago_
+- 🔀 Opened PR [#31](https://github.com/itokun99/miwarang/pull/31) "feat: trust & adoption hardening (research backlog #20)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 hours ago_
+- 🐛 Opened issue [#30](https://github.com/itokun99/miwarang/issues/30) "Capture stranded claude-delegator users (archived, 996 star…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 hours ago_
+- 🐛 Opened issue [#29](https://github.com/itokun99/miwarang/issues/29) "Publish skill + plugin to marketplaces (skills.sh, awesome …" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 hours ago_
+- 🐛 Opened issue [#28](https://github.com/itokun99/miwarang/issues/28) "Q2: Add `miwarang doctor` self-check command" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 hours ago_
+- 🐛 Opened issue [#27](https://github.com/itokun99/miwarang/issues/27) "Q2: Structured failure classification for fallback chain" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 hours ago_
+- 🐛 Opened issue [#26](https://github.com/itokun99/miwarang/issues/26) "Q1: Friendly error when config missing (hint: npx miwarang …" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 hours ago_
+- 🐛 Opened issue [#25](https://github.com/itokun99/miwarang/issues/25) "Q1: Rebuild integration dist bundles + bump manifests to 0.…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 hours ago_
+- 🐛 Opened issue [#24](https://github.com/itokun99/miwarang/issues/24) "Q1: Add CI workflow for bun test, tsc, check:skill" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 hours ago_
+- 🐛 Opened issue [#23](https://github.com/itokun99/miwarang/issues/23) "Q1: Sync MCP server version + negotiate protocol (spec 2026…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 hours ago_
+- 🐛 Opened issue [#22](https://github.com/itokun99/miwarang/issues/22) "Q1: Redact Koma background results (+ regression test)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 hours ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
@@ -32,8 +32,8 @@ _Last 10 public events — refreshed automatically._
 _Most active public repositories in the last 7 days — refreshed automatically._
 
 <!--START_SECTION:weekly-->
-1. [**prabu**](https://github.com/itokun99/prabu) — 📝 31 commits · 🔀 6 PRs · 🐛 11 issues · 🚀 1 release
-2. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 5 commits · 🔀 1 PR · 🐛 12 issues
+1. [**prabu**](https://github.com/itokun99/prabu) — 📝 27 commits · 🔀 5 PRs · 🐛 9 issues
+2. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 5 commits · 🔀 2 PRs · 🐛 23 issues
 <!--END_SECTION:weekly-->
 
 ## Projects
@@ -45,8 +45,8 @@ _Refreshed automatically — open-source repositories active in the last year (p
 
 | Repository | Description |
 | --- | --- |
-| [**codepelajar-react**](https://github.com/itokun99/codepelajar-react) ⭐ 10 | A Blogger Template with React JS (Open Source). · [codepelajar.blogspot.com](https://codepelajar.blogspot.com/) |
 | [**miwarang**](https://github.com/itokun99/miwarang) ⭐ 4 | Unified prompt-driven delegation tool: hand tasks to OpenCode CLI, Command Code, Koma, or any CLI a… |
+| [**codepelajar-react**](https://github.com/itokun99/codepelajar-react) ⭐ 10 | A Blogger Template with React JS (Open Source). · [codepelajar.blogspot.com](https://codepelajar.blogspot.com/) |
 | [**cmd-slim**](https://github.com/itokun99/cmd-slim) | Lean, fine tuned Command Code multi agent suite · Mix any models · Auto delegate tasks |
 | [**gowebp**](https://github.com/itokun99/gowebp) | Go library + CLI to convert images to/from WebP (wraps libwebp). brew install itokun99/gowebp/gowebp |
 | [**lazyomo**](https://github.com/itokun99/lazyomo) ⭐ 2 | Supported multiple config for Opencode + Oh My Openagent |
