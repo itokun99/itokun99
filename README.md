@@ -15,16 +15,16 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 🐛 Closed issue [#30](https://github.com/itokun99/miwarang/issues/30) "Capture stranded claude-delegator users (archived, 996 star…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
-- 🐛 Closed issue [#29](https://github.com/itokun99/miwarang/issues/29) "Publish skill + plugin to marketplaces (skills.sh, awesome …" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
-- 🐛 Closed issue [#28](https://github.com/itokun99/miwarang/issues/28) "Q2: Add `miwarang doctor` self-check command" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
-- 🔀 Merged PR [#31](https://github.com/itokun99/miwarang/pull/31) "feat: trust & adoption hardening (research backlog #20)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
-- 🐛 Closed issue [#27](https://github.com/itokun99/miwarang/issues/27) "Q2: Structured failure classification for fallback chain" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
-- 🐛 Closed issue [#25](https://github.com/itokun99/miwarang/issues/25) "Q1: Rebuild integration dist bundles + bump manifests to 0.…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
-- 🐛 Closed issue [#24](https://github.com/itokun99/miwarang/issues/24) "Q1: Add CI workflow for bun test, tsc, check:skill" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
-- 🐛 Closed issue [#23](https://github.com/itokun99/miwarang/issues/23) "Q1: Sync MCP server version + negotiate protocol (spec 2026…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
-- 🐛 Closed issue [#26](https://github.com/itokun99/miwarang/issues/26) "Q1: Friendly error when config missing (hint: npx miwarang …" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
-- 🐛 Closed issue [#22](https://github.com/itokun99/miwarang/issues/22) "Q1: Redact Koma background results (+ regression test)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
+- 🐛 Closed issue [#30](https://github.com/itokun99/miwarang/issues/30) "Capture stranded claude-delegator users (archived, 996 star…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
+- 🐛 Closed issue [#29](https://github.com/itokun99/miwarang/issues/29) "Publish skill + plugin to marketplaces (skills.sh, awesome …" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
+- 🐛 Closed issue [#28](https://github.com/itokun99/miwarang/issues/28) "Q2: Add `miwarang doctor` self-check command" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
+- 🔀 Merged PR [#31](https://github.com/itokun99/miwarang/pull/31) "feat: trust & adoption hardening (research backlog #20)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
+- 🐛 Closed issue [#27](https://github.com/itokun99/miwarang/issues/27) "Q2: Structured failure classification for fallback chain" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
+- 🐛 Closed issue [#25](https://github.com/itokun99/miwarang/issues/25) "Q1: Rebuild integration dist bundles + bump manifests to 0.…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
+- 🐛 Closed issue [#24](https://github.com/itokun99/miwarang/issues/24) "Q1: Add CI workflow for bun test, tsc, check:skill" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
+- 🐛 Closed issue [#23](https://github.com/itokun99/miwarang/issues/23) "Q1: Sync MCP server version + negotiate protocol (spec 2026…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
+- 🐛 Closed issue [#26](https://github.com/itokun99/miwarang/issues/26) "Q1: Friendly error when config missing (hint: npx miwarang …" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
+- 🐛 Closed issue [#22](https://github.com/itokun99/miwarang/issues/22) "Q1: Redact Koma background results (+ regression test)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
