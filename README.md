@@ -15,16 +15,16 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 🐛 Closed issue [#30](https://github.com/itokun99/miwarang/issues/30) "Capture stranded claude-delegator users (archived, 996 star…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
-- 🐛 Closed issue [#29](https://github.com/itokun99/miwarang/issues/29) "Publish skill + plugin to marketplaces (skills.sh, awesome …" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
-- 🐛 Closed issue [#28](https://github.com/itokun99/miwarang/issues/28) "Q2: Add `miwarang doctor` self-check command" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
-- 🔀 Merged PR [#31](https://github.com/itokun99/miwarang/pull/31) "feat: trust & adoption hardening (research backlog #20)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
-- 🐛 Closed issue [#27](https://github.com/itokun99/miwarang/issues/27) "Q2: Structured failure classification for fallback chain" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
-- 🐛 Closed issue [#25](https://github.com/itokun99/miwarang/issues/25) "Q1: Rebuild integration dist bundles + bump manifests to 0.…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
-- 🐛 Closed issue [#24](https://github.com/itokun99/miwarang/issues/24) "Q1: Add CI workflow for bun test, tsc, check:skill" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
-- 🐛 Closed issue [#23](https://github.com/itokun99/miwarang/issues/23) "Q1: Sync MCP server version + negotiate protocol (spec 2026…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
-- 🐛 Closed issue [#26](https://github.com/itokun99/miwarang/issues/26) "Q1: Friendly error when config missing (hint: npx miwarang …" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
-- 🐛 Closed issue [#22](https://github.com/itokun99/miwarang/issues/22) "Q1: Redact Koma background results (+ regression test)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 day ago_
+- 🐛 Closed issue [#33](https://github.com/itokun99/miwarang/issues/33) "Enhancement: miwarang config TUI (OpenTUI) - terminal edito…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
+- 🐛 Closed issue [#40](https://github.com/itokun99/miwarang/issues/40) "verify @opentui/core on darwin arm64 + keep the TUI optional" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
+- 🐛 Closed issue [#39](https://github.com/itokun99/miwarang/issues/39) "docs: configuration TUI page + reference update" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
+- 🐛 Closed issue [#38](https://github.com/itokun99/miwarang/issues/38) "cli: miwarang config entry with --json, --check, --edit, no…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
+- 🐛 Closed issue [#37](https://github.com/itokun99/miwarang/issues/37) "config-tui: save flow with diff confirm, backup, atomic wri…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
+- 🐛 Closed issue [#35](https://github.com/itokun99/miwarang/issues/35) "config-tui: OpenTUI shell with tabs, panes, and vim/tmux ke…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
+- 🐛 Closed issue [#36](https://github.com/itokun99/miwarang/issues/36) "config-tui: typed field editors (select, chips, regex list)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
+- 🐛 Closed issue [#34](https://github.com/itokun99/miwarang/issues/34) "config-tui: pure draft model over MiwarangConfig with valid…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
+- 🔀 Merged PR [#41](https://github.com/itokun99/miwarang/pull/41) "feat(config-tui): OpenTUI editor for the delegation config" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
+- 💬 Commented on [#41](https://github.com/itokun99/miwarang/pull/41) "feat(config-tui): OpenTUI editor for the delegation config" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _45 minutes ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
@@ -32,8 +32,9 @@ _Last 10 public events — refreshed automatically._
 _Most active public repositories in the last 7 days — refreshed automatically._
 
 <!--START_SECTION:weekly-->
-1. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 11 commits · 🔀 1 PR · 🐛 11 issues
-2. [**prabu**](https://github.com/itokun99/prabu) — 🐛 1 issue
+1. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 14 commits · 🔀 3 PRs · 🐛 19 issues
+2. [**tugas-5-algo**](https://github.com/itokun99/tugas-5-algo) — 📝 3 commits
+3. [**prabu**](https://github.com/itokun99/prabu) — 🐛 1 issue
 <!--END_SECTION:weekly-->
 
 ## Projects
