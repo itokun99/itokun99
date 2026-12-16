@@ -15,16 +15,16 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 🐛 Closed issue [#33](https://github.com/itokun99/miwarang/issues/33) "Enhancement: miwarang config TUI (OpenTUI) - terminal edito…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
-- 🐛 Closed issue [#40](https://github.com/itokun99/miwarang/issues/40) "verify @opentui/core on darwin arm64 + keep the TUI optional" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
-- 🐛 Closed issue [#39](https://github.com/itokun99/miwarang/issues/39) "docs: configuration TUI page + reference update" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
-- 🐛 Closed issue [#38](https://github.com/itokun99/miwarang/issues/38) "cli: miwarang config entry with --json, --check, --edit, no…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
-- 🐛 Closed issue [#37](https://github.com/itokun99/miwarang/issues/37) "config-tui: save flow with diff confirm, backup, atomic wri…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
-- 🐛 Closed issue [#35](https://github.com/itokun99/miwarang/issues/35) "config-tui: OpenTUI shell with tabs, panes, and vim/tmux ke…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
-- 🐛 Closed issue [#36](https://github.com/itokun99/miwarang/issues/36) "config-tui: typed field editors (select, chips, regex list)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
-- 🐛 Closed issue [#34](https://github.com/itokun99/miwarang/issues/34) "config-tui: pure draft model over MiwarangConfig with valid…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
-- 🔀 Merged PR [#41](https://github.com/itokun99/miwarang/pull/41) "feat(config-tui): OpenTUI editor for the delegation config" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _44 minutes ago_
-- 💬 Commented on [#41](https://github.com/itokun99/miwarang/pull/41) "feat(config-tui): OpenTUI editor for the delegation config" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _45 minutes ago_
+- 🔀 Opened PR [#30](https://github.com/itokun99/prabu/pull/30) "docs(design): multi-agent exploration with verified ZeroCla…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _6 hours ago_
+- 🐛 Opened issue [#55](https://github.com/itokun99/miwarang/issues/55) "docs(website): add a delegation-flow diagram to the quickst…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 hours ago_
+- 🐛 Opened issue [#51](https://github.com/itokun99/miwarang/issues/51) "MC-1: MCP cancellation and progress notifications" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _9 hours ago_
+- 🐛 Opened issue [#50](https://github.com/itokun99/miwarang/issues/50) "RM-1: Remote execution target (`hand`) with capability gati…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _9 hours ago_
+- 🐛 Opened issue [#49](https://github.com/itokun99/miwarang/issues/49) "RS-2: Resume a delegated session as a new turn" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _9 hours ago_
+- 🐛 Opened issue [#47](https://github.com/itokun99/miwarang/issues/47) "OC-1: MCP `output_contract`: full | summary | json" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _9 hours ago_
+- 🐛 Opened issue [#45](https://github.com/itokun99/miwarang/issues/45) "NC-1: Nanocode as a documented `command` backend profile" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _9 hours ago_
+- 🐛 Opened issue [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _9 hours ago_
+- 🐛 Opened issue [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _9 hours ago_
+- 🐛 Opened issue [#46](https://github.com/itokun99/miwarang/issues/46) "NC-2: Guard the `nc` alias collision (netcat)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _9 hours ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
@@ -32,9 +32,9 @@ _Last 10 public events — refreshed automatically._
 _Most active public repositories in the last 7 days — refreshed automatically._
 
 <!--START_SECTION:weekly-->
-1. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 14 commits · 🔀 3 PRs · 🐛 19 issues
-2. [**tugas-5-algo**](https://github.com/itokun99/tugas-5-algo) — 📝 3 commits
-3. [**prabu**](https://github.com/itokun99/prabu) — 🐛 1 issue
+1. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 16 commits · 🔀 4 PRs · 🐛 31 issues
+2. [**prabu**](https://github.com/itokun99/prabu) — 📝 3 commits · 🔀 2 PRs · 🐛 1 issue
+3. [**tugas-5-algo**](https://github.com/itokun99/tugas-5-algo) — 📝 3 commits
 <!--END_SECTION:weekly-->
 
 ## Projects
