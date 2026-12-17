@@ -15,16 +15,16 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 🐛 Closed issue [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _56 minutes ago_
-- 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _56 minutes ago_
-- 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _56 minutes ago_
-- 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 hour ago_
-- 💬 Commented on [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 hour ago_
-- 🐛 Closed issue [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 hour ago_
-- 💬 Commented on [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 hour ago_
-- 💬 Commented on [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 hour ago_
-- 💬 Commented on [#49](https://github.com/itokun99/miwarang/issues/49) "RS-2: Resume a delegated session as a new turn" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 hour ago_
-- 🐛 Closed issue [#49](https://github.com/itokun99/miwarang/issues/49) "RS-2: Resume a delegated session as a new turn" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 hour ago_
+- 🔀 Opened PR [#58](https://github.com/itokun99/miwarang/pull/58) "feat(mcp): nanocode delegation enhancements (#49, #50, #49-…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _3 hours ago_
+- 🐛 Closed issue [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 hours ago_
+- 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 hours ago_
+- 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 hours ago_
+- 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 hours ago_
+- 💬 Commented on [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 hours ago_
+- 🐛 Closed issue [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 hours ago_
+- 💬 Commented on [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 hours ago_
+- 💬 Commented on [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 hours ago_
+- 💬 Commented on [#49](https://github.com/itokun99/miwarang/issues/49) "RS-2: Resume a delegated session as a new turn" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 hours ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
@@ -32,7 +32,7 @@ _Last 10 public events — refreshed automatically._
 _Most active public repositories in the last 7 days — refreshed automatically._
 
 <!--START_SECTION:weekly-->
-1. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 17 commits · 🔀 6 PRs · 🐛 31 issues
+1. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 17 commits · 🔀 7 PRs · 🐛 31 issues
 2. [**prabu**](https://github.com/itokun99/prabu) — 📝 5 commits · 🔀 2 PRs · 🐛 1 issue
 3. [**tugas-5-algo**](https://github.com/itokun99/tugas-5-algo) — 📝 3 commits
 <!--END_SECTION:weekly-->
