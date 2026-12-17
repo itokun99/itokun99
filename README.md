@@ -15,16 +15,16 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 🐛 Closed issue [#55](https://github.com/itokun99/miwarang/issues/55) "docs(website): add a delegation-flow diagram to the quickst…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _9 minutes ago_
-- 🐛 Closed issue [#54](https://github.com/itokun99/miwarang/issues/54) "docs: explain why Miwarang uses single-harness delegation w…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _9 minutes ago_
-- 💬 Commented on [#55](https://github.com/itokun99/miwarang/issues/55) "docs(website): add a delegation-flow diagram to the quickst…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _10 minutes ago_
-- 💬 Commented on [#54](https://github.com/itokun99/miwarang/issues/54) "docs: explain why Miwarang uses single-harness delegation w…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _10 minutes ago_
-- 💬 Commented on [#44](https://github.com/itokun99/miwarang/issues/44) "Epic: MCP delegation hardening & Nanocode adapter" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _10 minutes ago_
-- 🔀 Merged PR [#57](https://github.com/itokun99/miwarang/pull/57) "docs(website): delegation-flow diagram and single-harness r…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _12 minutes ago_
-- 🐛 Closed issue [#45](https://github.com/itokun99/miwarang/issues/45) "NC-1: Nanocode as a documented `command` backend profile" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _12 minutes ago_
-- 🐛 Closed issue [#46](https://github.com/itokun99/miwarang/issues/46) "NC-2: Guard the `nc` alias collision (netcat)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _12 minutes ago_
-- 🔀 Merged PR [#56](https://github.com/itokun99/miwarang/pull/56) "feat(mcp): output contracts, sessionId wait/cancel, nc guar…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _12 minutes ago_
-- 🐛 Closed issue [#48](https://github.com/itokun99/miwarang/issues/48) "RS-1: Persist and accept harness `sessionId`" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _12 minutes ago_
+- 🐛 Closed issue [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _56 minutes ago_
+- 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _56 minutes ago_
+- 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _56 minutes ago_
+- 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 hour ago_
+- 💬 Commented on [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 hour ago_
+- 🐛 Closed issue [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 hour ago_
+- 💬 Commented on [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 hour ago_
+- 💬 Commented on [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 hour ago_
+- 💬 Commented on [#49](https://github.com/itokun99/miwarang/issues/49) "RS-2: Resume a delegated session as a new turn" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 hour ago_
+- 🐛 Closed issue [#49](https://github.com/itokun99/miwarang/issues/49) "RS-2: Resume a delegated session as a new turn" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _1 hour ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
