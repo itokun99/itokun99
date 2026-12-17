@@ -15,16 +15,16 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 🔀 Opened PR [#30](https://github.com/itokun99/prabu/pull/30) "docs(design): multi-agent exploration with verified ZeroCla…" in [itokun99/prabu](https://github.com/itokun99/prabu) · _12 hours ago_
-- 🐛 Opened issue [#55](https://github.com/itokun99/miwarang/issues/55) "docs(website): add a delegation-flow diagram to the quickst…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _12 hours ago_
-- 🐛 Opened issue [#51](https://github.com/itokun99/miwarang/issues/51) "MC-1: MCP cancellation and progress notifications" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
-- 🐛 Opened issue [#50](https://github.com/itokun99/miwarang/issues/50) "RM-1: Remote execution target (`hand`) with capability gati…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
-- 🐛 Opened issue [#49](https://github.com/itokun99/miwarang/issues/49) "RS-2: Resume a delegated session as a new turn" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
-- 🐛 Opened issue [#47](https://github.com/itokun99/miwarang/issues/47) "OC-1: MCP `output_contract`: full | summary | json" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
-- 🐛 Opened issue [#45](https://github.com/itokun99/miwarang/issues/45) "NC-1: Nanocode as a documented `command` backend profile" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
-- 🐛 Opened issue [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
-- 🐛 Opened issue [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
-- 🐛 Opened issue [#46](https://github.com/itokun99/miwarang/issues/46) "NC-2: Guard the `nc` alias collision (netcat)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _15 hours ago_
+- 🐛 Closed issue [#55](https://github.com/itokun99/miwarang/issues/55) "docs(website): add a delegation-flow diagram to the quickst…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _9 minutes ago_
+- 🐛 Closed issue [#54](https://github.com/itokun99/miwarang/issues/54) "docs: explain why Miwarang uses single-harness delegation w…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _9 minutes ago_
+- 💬 Commented on [#55](https://github.com/itokun99/miwarang/issues/55) "docs(website): add a delegation-flow diagram to the quickst…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _10 minutes ago_
+- 💬 Commented on [#54](https://github.com/itokun99/miwarang/issues/54) "docs: explain why Miwarang uses single-harness delegation w…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _10 minutes ago_
+- 💬 Commented on [#44](https://github.com/itokun99/miwarang/issues/44) "Epic: MCP delegation hardening & Nanocode adapter" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _10 minutes ago_
+- 🔀 Merged PR [#57](https://github.com/itokun99/miwarang/pull/57) "docs(website): delegation-flow diagram and single-harness r…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _12 minutes ago_
+- 🐛 Closed issue [#45](https://github.com/itokun99/miwarang/issues/45) "NC-1: Nanocode as a documented `command` backend profile" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _12 minutes ago_
+- 🐛 Closed issue [#46](https://github.com/itokun99/miwarang/issues/46) "NC-2: Guard the `nc` alias collision (netcat)" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _12 minutes ago_
+- 🔀 Merged PR [#56](https://github.com/itokun99/miwarang/pull/56) "feat(mcp): output contracts, sessionId wait/cancel, nc guar…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _12 minutes ago_
+- 🐛 Closed issue [#48](https://github.com/itokun99/miwarang/issues/48) "RS-1: Persist and accept harness `sessionId`" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _12 minutes ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
@@ -32,8 +32,8 @@ _Last 10 public events — refreshed automatically._
 _Most active public repositories in the last 7 days — refreshed automatically._
 
 <!--START_SECTION:weekly-->
-1. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 16 commits · 🔀 4 PRs · 🐛 31 issues
-2. [**prabu**](https://github.com/itokun99/prabu) — 📝 3 commits · 🔀 2 PRs · 🐛 1 issue
+1. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 17 commits · 🔀 6 PRs · 🐛 31 issues
+2. [**prabu**](https://github.com/itokun99/prabu) — 📝 5 commits · 🔀 2 PRs · 🐛 1 issue
 3. [**tugas-5-algo**](https://github.com/itokun99/tugas-5-algo) — 📝 3 commits
 <!--END_SECTION:weekly-->
 
