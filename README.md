@@ -32,8 +32,8 @@ _Last 10 public events — refreshed automatically._
 _Most active public repositories in the last 7 days — refreshed automatically._
 
 <!--START_SECTION:weekly-->
-1. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 17 commits · 🔀 7 PRs · 🐛 31 issues
-2. [**prabu**](https://github.com/itokun99/prabu) — 📝 5 commits · 🔀 2 PRs · 🐛 1 issue
+1. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 7 commits · 🔀 6 PRs · 🐛 20 issues
+2. [**prabu**](https://github.com/itokun99/prabu) — 📝 5 commits · 🔀 2 PRs
 3. [**tugas-5-algo**](https://github.com/itokun99/tugas-5-algo) — 📝 3 commits
 <!--END_SECTION:weekly-->
 
