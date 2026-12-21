@@ -34,7 +34,7 @@ _Most active public repositories in the last 7 days — refreshed automatically.
 <!--START_SECTION:weekly-->
 1. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 7 commits · 🔀 6 PRs · 🐛 20 issues
 2. [**prabu**](https://github.com/itokun99/prabu) — 📝 5 commits · 🔀 2 PRs
-3. [**tugas-5-algo**](https://github.com/itokun99/tugas-5-algo) — 📝 3 commits
+3. [**tugas-5-algo**](https://github.com/itokun99/tugas-5-algo) — 📝 2 commits
 <!--END_SECTION:weekly-->
 
 ## Projects
