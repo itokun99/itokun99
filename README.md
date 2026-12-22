@@ -15,7 +15,7 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 📝 Pushed 1 commit to [itokun99/miwarang](https://github.com/itokun99/miwarang) (`feat/docs-website`) — "docs(website): delegation-flow diagram and single-harness rationale (…" · _4 days ago_
+- 📝 Pushed 1 commit to [itokun99/miwarang](https://github.com/itokun99/miwarang) (`feat/docs-website`) — "docs(website): delegation-flow diagram and single-harness rationale (…" · _5 days ago_
 - 🔀 Opened PR [#58](https://github.com/itokun99/miwarang/pull/58) "feat(mcp): nanocode delegation enhancements (#49, #50, #49-…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _4 days ago_
 - 🐛 Closed issue [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _4 days ago_
 - 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _4 days ago_
