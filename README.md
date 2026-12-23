@@ -17,14 +17,14 @@ _Last 10 public events — refreshed automatically._
 <!--START_SECTION:activity-->
 - 📝 Pushed 1 commit to [itokun99/miwarang](https://github.com/itokun99/miwarang) (`feat/docs-website`) — "docs(website): delegation-flow diagram and single-harness rationale (…" · _6 days ago_
 - 🔀 Opened PR [#58](https://github.com/itokun99/miwarang/pull/58) "feat(mcp): nanocode delegation enhancements (#49, #50, #49-…" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 days ago_
-- 🐛 Closed issue [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 days ago_
-- 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 days ago_
-- 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 days ago_
-- 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 days ago_
-- 💬 Commented on [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 days ago_
-- 🐛 Closed issue [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 days ago_
-- 💬 Commented on [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 days ago_
-- 💬 Commented on [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _5 days ago_
+- 🐛 Closed issue [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 days ago_
+- 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 days ago_
+- 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 days ago_
+- 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 days ago_
+- 💬 Commented on [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 days ago_
+- 🐛 Closed issue [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 days ago_
+- 💬 Commented on [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 days ago_
+- 💬 Commented on [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _6 days ago_
 <!--END_SECTION:activity-->
 
 ## Top Projects This Week
@@ -32,8 +32,8 @@ _Last 10 public events — refreshed automatically._
 _Most active public repositories in the last 7 days — refreshed automatically._
 
 <!--START_SECTION:weekly-->
-1. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 3 commits · 🔀 4 PRs · 🐛 12 issues
-2. [**prabu**](https://github.com/itokun99/prabu) — 📝 5 commits · 🔀 2 PRs
+1. [**miwarang**](https://github.com/itokun99/miwarang) — 📝 1 commit · 🔀 3 PRs
+2. [**prabu**](https://github.com/itokun99/prabu) — 📝 1 commit
 <!--END_SECTION:weekly-->
 
 ## Projects
@@ -45,8 +45,8 @@ _Refreshed automatically — open-source repositories active in the last year (p
 
 | Repository | Description |
 | --- | --- |
-| [**miwarang**](https://github.com/itokun99/miwarang) ⭐ 4 | Unified prompt-driven delegation tool: hand tasks to OpenCode CLI, Command Code, Koma, or any CLI a… |
 | [**codepelajar-react**](https://github.com/itokun99/codepelajar-react) ⭐ 10 | A Blogger Template with React JS (Open Source). · [codepelajar.blogspot.com](https://codepelajar.blogspot.com/) |
+| [**miwarang**](https://github.com/itokun99/miwarang) ⭐ 4 | Unified prompt-driven delegation tool: hand tasks to OpenCode CLI, Command Code, Koma, or any CLI a… |
 | [**cmd-slim**](https://github.com/itokun99/cmd-slim) | Lean, fine tuned Command Code multi agent suite · Mix any models · Auto delegate tasks |
 | [**gowebp**](https://github.com/itokun99/gowebp) | Go library + CLI to convert images to/from WebP (wraps libwebp). brew install itokun99/gowebp/gowebp |
 | [**lazyomo**](https://github.com/itokun99/lazyomo) ⭐ 2 | Supported multiple config for Opencode + Oh My Openagent |
