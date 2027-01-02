@@ -15,7 +15,7 @@ I believe the future of software engineering is not about writing more code — 
 _Last 10 public events — refreshed automatically._
 
 <!--START_SECTION:activity-->
-- 📝 Pushed 1 commit to [itokun99/miwarang](https://github.com/itokun99/miwarang) (`main`) — "feat(mcp): nanocode delegation enhancements (#49, #50, #49-53) (#58)" · _2 days ago_
+- 📝 Pushed 2 commits to [itokun99/miwarang](https://github.com/itokun99/miwarang) (`main`) — "feat: update docs" · _1 day ago_
 - 🐛 Closed issue [#44](https://github.com/itokun99/miwarang/issues/44) "Epic: MCP delegation hardening & Nanocode adapter" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _2 days ago_
 - 💬 Commented on [#53](https://github.com/itokun99/miwarang/issues/53) "FO-1: Fan-out with per-item partial failure" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _2 days ago_
 - 💬 Commented on [#52](https://github.com/itokun99/miwarang/issues/52) "RS-3: Recover background runs after an MCP server restart" in [itokun99/miwarang](https://github.com/itokun99/miwarang) · _2 days ago_
